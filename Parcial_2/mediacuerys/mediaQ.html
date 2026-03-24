@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae de Bruce Wayne</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Times New Roman, serif;
+      font-size: 14px;
+      padding: 16px;
+      background: #fff;
+      color: #000;
+    }
+
+    h1 {
+      font-size: 1.5em;
+      font-weight: bold;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 1.1em;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    ul {
+      list-style: disc;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 4px;
+      line-height: 1.4;
+    }
+
+    .fecha {
+      color: #0000cc;
+      text-decoration: underline;
+    }
+
+    .contenedor {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .seccion {
+      padding: 8px;
+      margin-bottom: 8px;
+    }
+
+    /* ── Hasta 600px: 1 columna ── */
+    @media (width <= 600px) {
+      .seccion {
+        width: 100%;
+      }
+    }
+
+    /* ── 600px hasta 1200px: 2 columnas ── */
+    @media (600px <= width <= 1200px) {
+      .seccion {
+        width: 50%;
+      }
+    }
+
+    /* ── A partir de 1200px: 3 columnas ── */
+    @media (width >= 1200px) {
+      .seccion {
+        width: 33.33%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Curriculum Vitae de Bruce Wayne</h1>
+
+  <div class="contenedor">
+
+    <div class="seccion">
+      <h2>Datos personales</h2>
+      <ul>
+        <li>Nombre completo: <strong>Bruce Wayne</strong></li>
+        <li>Fecha de nacimiento: <strong>1/5/1939</strong></li>
+        <li>Lugar de nacimiento: <strong>Gotham City</strong></li>
+      </ul>
+    </div>
+
+    <div class="seccion">
+      <h2>Formación académica</h2>
+      <ul>
+        <li><span class="fecha">1956-1961:</span> <strong>Universidad del Espantapájaros</strong></li>
+        <li><span class="fecha">1952-1956:</span> <strong>Instituto de Dos Caras</strong></li>
+        <li><span class="fecha">1944-1952:</span> <strong>Escuela Primaria del Joker</strong></li>
+      </ul>
+    </div>
+
+    <div class="seccion">
+      <h2>Experiencia laboral</h2>
+      <ul>
+        <li><span class="fecha">1975-1985:</span> <strong>En el paro</strong></li>
+        <li><span class="fecha">1965-1975:</span> <strong>Cazavillanos y demás chusma</strong></li>
+        <li><span class="fecha">1962-1965:</span> <strong>Aprendiz de superhéroe</strong></li>
+      </ul>
+    </div>
+
+  </div>
+
+</body>
+</html>
